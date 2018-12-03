@@ -14,4 +14,7 @@ Kláruðum nodes, núna er hægt a displaya Users.
 Smá villa ennþá við að gera marga í einu
 
 
+3/12
+Kláruðum store, og total, unnum við kennitölur í linked lista
+Næst þarf að láta sækja í kennitölu 
 
