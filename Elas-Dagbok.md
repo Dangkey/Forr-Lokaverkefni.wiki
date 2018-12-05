@@ -18,3 +18,6 @@ Smá villa ennþá við að gera marga í einu
 Kláruðum store, og total, unnum við kennitölur í linked lista
 Næst þarf að láta sækja í kennitölu 
 
+5/12
+ALVEG AÐ VERÐA BÚIN wohoooooooooo
+Lagaði fullt af shop items til að reikna rétt út, núna er líka hægt að sækja í kennitölu með getKT
