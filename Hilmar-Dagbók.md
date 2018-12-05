@@ -6,3 +6,7 @@ Kláraði að gera Linked List.
 
 03.12.2018
 Reyndi að laga Linked Listann
+
+04.12.2018
+Lagaði Linked Listann þannig að það sé hægt að ná í gögn úr honum.
+Lagaði allt hjá elasi og eggerti.
